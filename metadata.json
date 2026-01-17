@@ -1,0 +1,8 @@
+{
+  "name": "Athlete Management System",
+  "description": "A comprehensive platform for athletes to manage performance metrics, injury recovery, financial planning, and AI-driven career insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
